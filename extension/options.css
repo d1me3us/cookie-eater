@@ -1,0 +1,117 @@
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 16px;
+  --bg-color: #222222;
+  --text-color: #f0f0f0;
+  --text-color-secondary: #5f5f5f;
+  --input-bg-color: #444444;
+  --accent-color: #007bff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  width: 360px;
+  min-height: 320px;
+  margin: 0;
+  color: var(--text-color);
+}
+
+main {
+  background: var(--bg-color);
+}
+
+.panel {
+  display: grid;
+  gap: 18px;
+  padding: 18px;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+h1,
+p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+#siteLabel {
+  max-width: 270px;
+  overflow: hidden;
+  color: var(--text-color-secondary);
+  font-size: 12px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.checkbox-label {
+  color: var(--text-color);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+input[type="checkbox"] {
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  border: 3px solid var(--input-bg-color);
+  border-radius: 6px;
+  background: var(--input-bg-color);
+}
+input[type="checkbox"]:checked {
+  background: var(--accent-color);
+}
+
+.textarea-label {
+  color: var(--text-color);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 150px;
+  resize: vertical;
+  border: 0;
+  border-radius: 6px;
+  padding: 6px 8px;
+  color: var(--text-color);
+  background: var(--input-bg-color);
+  line-height: 1.2;
+}
+
+textarea:focus,
+input[type="checkbox"]:focus-visible {
+  outline: 3px solid var(--accent-color);
+  outline-offset: 2px;
+}
+
+#status {
+  min-height: 18px;
+  color: var(--accent-color);
+}
+
+#version {
+  color: var(--text-color-secondary);
+}
